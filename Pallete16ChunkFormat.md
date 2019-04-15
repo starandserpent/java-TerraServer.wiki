@@ -1,6 +1,5 @@
 Pawlost´s knowladge:
 
-#Pallete16ChunkFormat 
 ## Purpose of the class:
 Creating Block Buffers for world generation and meshes
 

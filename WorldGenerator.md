@@ -1,0 +1,1 @@
+Simple example of world generator interface 

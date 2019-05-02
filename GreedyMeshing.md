@@ -1,0 +1,1 @@
+Finishes the culling, sets textures and indexes

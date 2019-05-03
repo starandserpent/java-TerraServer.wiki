@@ -1,2 +1,5 @@
 TestGameApp
 Simple simulation of game inside Terra
+
+WorldGenerator
+Simple example of world generator interface

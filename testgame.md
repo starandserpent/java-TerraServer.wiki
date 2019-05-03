@@ -1,3 +1,4 @@
+Simple game simulation for Terra
 ## package test
 # TestGameApp
 Simple simulation of game inside Terra

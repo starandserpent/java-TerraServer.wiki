@@ -16,7 +16,7 @@ Terra is a voxel engine composed of multiple modules. Currently, those are:
 * terra-io-files: terra-offheap data saving and loading using files
 * terra-net-*: networking server and client using Aeron with terra-offheap
   * Not a full solution for multiplayer voxel game
-* terra-testgame: simple, ugly, singleplayer voxel world
+* [terra-testgame](starandserpent/Terra/wiki/testgame): simple, ugly, singleplayer voxel world
   * Does not use nearly all Terra features
   * Did I mention it is ugly?
   

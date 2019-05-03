@@ -1,5 +1,6 @@
-TestGameApp
+## package test
+# TestGameApp
 Simple simulation of game inside Terra
 
-WorldGenerator
+# WorldGenerator
 Simple example of world generator interface

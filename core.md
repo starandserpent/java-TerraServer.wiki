@@ -1,1 +1,1 @@
-Contains neccesary core elements for terra functionality
+Contains neccesary core elements for terra functionality and API

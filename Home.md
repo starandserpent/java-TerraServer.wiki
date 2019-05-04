@@ -14,7 +14,8 @@ Terra is a voxel engine composed of multiple modules. Currently, those are:
   * NOT A SAFE, PUBLIC API (memory corruption is *possible* if misused)
   * Direct usage in application code should be minimized
 * [terra-io-files](io-files): terra-offheap data saving and loading using files
-* [terra-server](net-server)[terra-client](net-client): networking server and client using Aeron with terra-offheap
+* [terra-server](net-server) 
+ [terra-client](net-client): networking server and client using Aeron with terra-offheap
   * Not a full solution for multiplayer voxel game
 * [terra-testgame](testgame): simple singleplayer voxel world
   

@@ -10,7 +10,7 @@ Terra is a voxel engine composed of multiple modules. Currently, those are:
 * terra-meshgen: mesh generators to visualize data
   * Also, texture management utilies
   * Uses only safe terra-core APIs; you'll need to provide the renderer
-* terra-offheap: implementation of terra-core that uses offheap memory
+* [terra-offheap](offheap): implementation of terra-core that uses offheap memory
   * NOT A SAFE, PUBLIC API (memory corruption is *possible* if misused)
   * Direct usage in application code should be minimized
 * terra-io-files: terra-offheap data saving and loading using files

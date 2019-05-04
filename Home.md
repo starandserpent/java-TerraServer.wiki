@@ -5,7 +5,7 @@ This wiki will eventually contain instructions and useful information about Terr
 # Terra
 Terra is a voxel engine composed of multiple modules. Currently, those are:
 
-* terra-core: public, safe and documented APIs
+* terra-core:[terra-core](core) public, safe and documented APIs
   * For manipulating blocks in the world, you only need this
 * terra-meshgen: mesh generators to visualize data
   * Also, texture management utilies

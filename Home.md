@@ -20,13 +20,12 @@ Terra is a voxel engine composed of multiple modules. Currently, those are:
 * [terra-testgame](testgame): simple singleplayer voxel world
   
 Hierarchy tree:
-* terra-net-server
+  * terra-net-server
   * terra-net-client
     * terra-net-core
-* terra-testgame
-  * terra-offheap
-    * terra-meshgen
-      * terra-core
+* terra-offheap
+  * terra-meshgen
+    * terra-core
 * terra-io-files
     
     

@@ -17,8 +17,7 @@ Terra is a voxel engine composed of multiple modules. Currently, those are:
 * [terra-server](net-server) 
  [terra-client](net-client): networking server and client using Aeron with terra-offheap
   * Not a full solution for multiplayer voxel game
-* [terra-testgame](testgame): simple singleplayer voxel world
-  
+
 Hierarchy tree:
   * terra-net-server
   * terra-net-client

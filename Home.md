@@ -2,7 +2,7 @@ Welcome to the Terra wiki!
 
 This wiki will eventually contain instructions and useful information about Terra and it's use.
 
-# Terra
+# Terra Server
 Terra is a voxel engine composed of multiple modules. Currently, those are:
 
 * [terra-core](core): public, safe and documented APIs
